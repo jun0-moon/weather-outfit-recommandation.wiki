@@ -10,6 +10,7 @@ API 키는 코드에 직접 노출하지 않고, 환경 변수(Environment Varia
 import os
 
 GEMINI_API_KEY = os.environ.get("GOOGLE_API_KEY")
+
 OPEN_WEATHER_MAP_API_KEY = os.environ.get("OPEN_WEATHER_MAP_API_KEY")
 
 
