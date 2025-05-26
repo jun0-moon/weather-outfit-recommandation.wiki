@@ -11,3 +11,23 @@
 - 위치 기반 날씨 API 연동
 - 머신러닝 기반 의상 추천
 - 웹 인터페이스 제공
+
+## 디렉토리 구조
+
+```bash
+WEATHER-OUTFIT-RECOMMANDATION
+│  .gitignore
+│  README.md
+│  
+├─backend
+│  │  app.py
+│  │  constants.py
+│  └─ requirements.txt
+│
+└─frontend
+    │  index.html
+    │  package-lock.json
+    │  package.json
+    │  script.js
+    └─ style.css
+```
