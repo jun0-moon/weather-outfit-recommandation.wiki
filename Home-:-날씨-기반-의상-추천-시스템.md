@@ -1,5 +1,5 @@
 
-![task](https://github.com/user-attachments/assets/0d243b1a-f526-40f7-8a4e-3b607e3db273)
+![화면 녹화 중 2025-05-26 151719](https://github.com/user-attachments/assets/41a81cbf-f7a5-4976-9da0-49a3b960ce89)
 
 ## 개요
 
