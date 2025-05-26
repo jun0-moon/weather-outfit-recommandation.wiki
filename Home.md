@@ -14,7 +14,7 @@
 
 ## 디렉토리 구조
 
-```bash
+```python
 WEATHER-OUTFIT-RECOMMANDATION
 │  .gitignore
 │  README.md
