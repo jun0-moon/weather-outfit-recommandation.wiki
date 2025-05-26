@@ -6,13 +6,13 @@ API 키는 코드에 직접 노출하지 않고, 환경 변수(Environment Varia
 ---
 
 ## 코드 설명
-
+```python3
 import os
 
 GEMINI_API_KEY = os.environ.get("GOOGLE_API_KEY")
 
 OPEN_WEATHER_MAP_API_KEY = os.environ.get("OPEN_WEATHER_MAP_API_KEY")
-
+```
 
 - `os.environ.get("환경변수명")`은 시스템의 환경 변수에서 해당 이름의 값을 읽어옵니다.
 - `GEMINI_API_KEY`에는 Google Gemini API 키가,  
