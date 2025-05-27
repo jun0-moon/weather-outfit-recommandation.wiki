@@ -1,0 +1,8 @@
+- [Home](Home)
+- [Weather Outfit Recommendation](Weather-Outfit-Recommendation)
+- [Getting Started](Getting-Started)
+- [Features](Features)
+- [Usage](Usage)
+- [API](API)
+- [Contributing](Contributing)
+- [License](License)
