@@ -2,4 +2,3 @@
 - [환경 변수 API 키 관리 가이드](https://github.com/jun0-moon/weather-outfit-recommandation/wiki/%ED%99%98%EA%B2%BD-%EB%B3%80%EC%88%98-API-%ED%82%A4-%EA%B4%80%EB%A6%AC-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [🖥️ 프론트엔드(Frontend)](https://github.com/jun0-moon/weather-outfit-recommandation/wiki/%F0%9F%96%A5%EF%B8%8F-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C(Frontend))
 - [🚀 서버(Backend)](https://github.com/jun0-moon/weather-outfit-recommandation/wiki/%F0%9F%9A%80-%EC%84%9C%EB%B2%84(Backend))
-- [License](License)
